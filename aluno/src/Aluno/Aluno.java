@@ -28,8 +28,16 @@ public class Aluno {
  }
  public String toString(){
     double notaFinal = mediaPonderada(30,35,35);
-    return "Nome: "+nome+
-           "\nMédia Final: "+String.format("%.2f",notaFinal);
+   String resultado;
+   if(notaFinal >= 6){
+      resultado = "Aprovado";
+   }else{
+      resultado = "Reprovado\nFaltam "+String.format("%.2f", (6.0 - notaFinal));
+                  
+   }
+   return "Nome: "+nome+
+          "\nMédia Final: "+String.format("%.2f",notaFinal)+
+          "\nSituação: "+resultado;
  }
 
 
