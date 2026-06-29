@@ -24,13 +24,7 @@ public class Main {
         
         double notaFinal = a1.mediaPonderada(30,35,35)*10;
 
-        if (notaFinal >= 6){
-            System.out.println("Aprovado");
-        }else{
-            System.out.println("Reprovado");
-            double falta = 60.0 - notaFinal;
-            System.out.printf("Faltam %.2f Pontos ",falta);
-        }
+       
         System.out.println(a1.toString());
         
 
